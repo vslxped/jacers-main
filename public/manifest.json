@@ -1,0 +1,15 @@
+{
+  "name": "Jacer",
+  "short_name": "Jacer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101b2b",
+  "theme_color": "#101b2b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
