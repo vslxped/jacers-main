@@ -591,6 +591,8 @@ body #game-world.flipped-route { background: linear-gradient(180deg, #5b3285 0%,
 .customization-screen .cosmetic-card-choice > span:not(.cosmetic-icon) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .credits-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; width: min(560px, 90vw); margin: 20px 0; }
 .credits-list b { padding: 24px 10px; border: 1px solid #385267; color: #f6c46e; background: #143746cc; }
+.credits-signature { margin: 14px 0; color: #c4d1bd; font: .7rem 'DM Mono', monospace; text-align: center; }
+.credits-signature b { display: block; margin-bottom: 4px; color: #f6c46e; letter-spacing: .08em; }
 .leaderboard-list { display: grid; gap: 6px; width: min(820px, 90vw); margin: 10px 0 24px; }
 .leaderboard-entry { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; grid-template-areas: "rank username time" ". level action" ". abilities abilities" "controls controls controls"; gap: 7px 12px; align-items: center; padding: 12px 14px; border-bottom: 1px solid #385267; background: #143746cc; text-align: left; }
 .leaderboard-entry > b { grid-area: rank; color: #ed7657; font: .7rem 'DM Mono', monospace; }
